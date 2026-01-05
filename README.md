@@ -1,7 +1,7 @@
 # privacy-mode.nvim
 
-A Neovim plugin that uses ROT13 encoding to make your text unreadable to
-shoulder surfers. Perfect for writing text on airplanes or in public spaces.
+A Neovim plugin that uses [ROT13][rot13] encoding to make your text unreadable
+to shoulder surfers. Perfect for writing text on airplanes or in public spaces.
 
 > [!NOTE]
 > This will be mostly tailored to my personal writing practices and to solve
@@ -90,3 +90,5 @@ lua require("privacy-mode").setup()
 ## License
 
 MIT
+
+[rot13]: https://en.wikipedia.org/wiki/ROT13
