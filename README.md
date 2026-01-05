@@ -10,11 +10,7 @@ to shoulder surfers. Perfect for writing text on airplanes or in public spaces.
 > Also, the code is heavily written by LLM coding agents. Bootstrapped with
 > Claude Code before boarding my flight.
 
-## Demo
-
-<video src="https://s3.vipul.xyz/blog/privacy-mode-demo.mp4" controls width="100%"></video>
-
-![Demo](https://s3.vipul.xyz/blog/privacy-mode-demo.gif)
+Demo [here](https://s3.vipul.xyz/blog/privacy-mode-demo.mp4).
 
 ## Features
 
